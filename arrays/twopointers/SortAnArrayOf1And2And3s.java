@@ -1,4 +1,4 @@
-package com.manoj.arrays;
+package com.manoj.arrays.twopointers;
 
 public class SortAnArrayOf1And2And3s {
     public void sortZeroesOnesAndTwos(int[] arr) {

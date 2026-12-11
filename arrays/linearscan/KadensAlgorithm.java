@@ -1,4 +1,4 @@
-package com.manoj.arrays;
+package com.manoj.arrays.linearscan;
 
 public class KadensAlgorithm {
     public void subArraySumApproach1(int[] arr) {

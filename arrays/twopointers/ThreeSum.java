@@ -1,4 +1,4 @@
-package com.manoj.arrays;
+package com.manoj.arrays.twopointers;
 
 import java.util.*;
 
