@@ -1,4 +1,4 @@
-package com.manoj.recursion;
+package com.manoj.recursionandbacktracking.subsetsandcombinations;
 
 import java.util.*;
 
