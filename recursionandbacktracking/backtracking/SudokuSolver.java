@@ -1,4 +1,4 @@
-package com.manoj.recursionandbacktracking;
+package com.manoj.recursionandbacktracking.backtracking;
 
 public class SudokuSolver {
     public void sudokuSolver(char[][] board){
