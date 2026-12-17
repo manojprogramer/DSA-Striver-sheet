@@ -21,7 +21,7 @@ public class DiamondProblem implements B,A{
     }
     @Override
     public void fun(){
-        A.super.fun();
+        B.super.fun();
     }
 
     @Override

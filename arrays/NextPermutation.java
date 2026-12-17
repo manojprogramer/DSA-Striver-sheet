@@ -1,10 +1,5 @@
 package com.manoj.arrays;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Comparator;
-import java.util.List;
-
 public class NextPermutation {
     public void nextPermutation(int[] arr) {
         int index = -1;
