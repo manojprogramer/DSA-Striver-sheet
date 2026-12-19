@@ -3,7 +3,7 @@ package com.manoj.arrays;
 import java.util.*;
 
 public class FourSum {
-    public void fourSumBruteForceApproach(int[] nums, int target) {
+    public List<List<Integer>> fourSumBruteForceApproach(int[] nums, int target) {
         Set<List<Integer>>set = new HashSet<>();
         for(int i = 0; i < nums.length; i++) {
             for(int j = i+1; j < nums.length; j++) {
@@ -22,10 +22,10 @@ public class FourSum {
                 }
             }
         }
-        List<List<Integer>> list = new ArrayList<>(set);
-        System.out.println(list);
+        List<List<Integer>> ans = new ArrayList<>(set);
+        return ans;
     }
-    public void fourSumBetterApproach(int[] nums, int target) {
+    public List<List<Integer>> fourSumBetterApproach(int[] nums, int target) {
         Set<List<Integer>> set = new HashSet<>();
         for(int i = 0; i < nums.length; i++) {
             for(int j = i+1; j < nums.length; j++) {
@@ -48,10 +48,10 @@ public class FourSum {
                 }
             }
         }
-        List<List<Integer>> sol = new ArrayList<>(set);
-        System.out.println(sol);
+        List<List<Integer>> ans = new ArrayList<>(set);
+        return ans;
     }
-    public void fourSumOptimalApproach(int[] nums, int target) {
+    public List<List<Integer>> fourSumOptimalApproach(int[] nums, int target) {
         Arrays.sort(nums);
         Set<List<Integer>> set = new HashSet<>();
         for(int i = 0; i < nums.length; i++) {
@@ -80,14 +80,7 @@ public class FourSum {
                 }
             }
         }
-        List<List<Integer>> list = new ArrayList<>(set);
-        System.out.println(list);
-    }
-    public static void main(String[] args) {
-        int[] nums = {1, -2, 3, 5, 7, 9};
-        FourSum f = new FourSum();
-//        f.fourSumBruteForceApproach(nums,5);
-//        f.fourSumBetterApproach(nums,9);
-        f.fourSumOptimalApproach(nums,7);
+        List<List<Integer>> ans = new ArrayList<>(set);
+        return ans;
     }
 }
